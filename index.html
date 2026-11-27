@@ -34,6 +34,7 @@
     "name": "Jiekai He",
     "alternateName": "何杰凯",
     "url": "https://jackhe496.github.io/",
+    "image": "https://jackhe496.github.io/assets/portrait@2x.webp",
     "email": "mailto:jack20070413@mail.ustc.edu.cn",
     "affiliation": {
       "@type": "CollegeOrUniversity",
@@ -77,12 +78,10 @@
         </ul>
       </div>
 
-      <!-- Portrait slot. To add a photo, put a 4:5 image (about 480×600, WebP or JPEG) at
-           /assets/portrait.webp and replace the placeholder <div> below with:
-           <img src="/assets/portrait.webp" width="480" height="600" alt="Portrait of Jiekai He">
-           The placeholder is hidden on phones; a real photo shows on every screen size. -->
+      <!-- Portrait: 4:5 crop, 480×600 plus a 960×1200 copy for high-density screens.
+           To replace it, overwrite both files in /assets/ with the same sizes. -->
       <figure class="portrait">
-        <div class="portrait-placeholder" aria-hidden="true">JH</div>
+        <img src="/assets/portrait.webp" srcset="/assets/portrait.webp 1x, /assets/portrait@2x.webp 2x" width="480" height="600" alt="Portrait of Jiekai He">
       </figure>
     </section>
 

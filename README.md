@@ -8,7 +8,7 @@ used only for the light/dark toggle, and every page reads fine without it.
 
 | Path | Purpose |
 | --- | --- |
-| `index.html` | Home: name, bio, contact links, portrait slot, Research, Projects, News |
+| `index.html` | Home: name, bio, contact links, portrait, Research, Projects, News |
 | `cv/index.html` | HTML version of the CV, mirroring the PDF |
 | `assets/Jiekai_He_CV.pdf` | Downloadable one-page CV, built from `cv-source/` |
 | `cv-source/Jiekai_He_CV.tex` | LaTeX source of the CV PDF |
@@ -41,9 +41,8 @@ Edit the HTML directly; the text sits in plain, commented markup.
   ```
 
   The CV must stay on one page; check the PDF after each change.
-- **Portrait**: put a 4:5 photo (about 480×600, WebP or JPEG) at `assets/portrait.webp`,
-  then follow the comment above `<figure class="portrait">` in `index.html` — replace the
-  placeholder `<div>` with the `<img>` line given there.
+- **Portrait**: `assets/portrait.webp` (480×600) and `assets/portrait@2x.webp` (960×1200),
+  both 4:5 crops. To change the photo, overwrite both files with the same sizes.
 
 ### Things to update once a year
 
