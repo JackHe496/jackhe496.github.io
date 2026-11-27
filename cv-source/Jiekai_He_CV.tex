@@ -1,0 +1,96 @@
+% Jiekai He — one-page academic CV
+% Build:  pdflatex Jiekai_He_CV.tex   (run twice is not needed; no cross-references)
+% Then copy Jiekai_He_CV.pdf to ../assets/Jiekai_He_CV.pdf.
+% Keep this file in step with /cv/index.html: when one changes, update the other.
+
+\documentclass[11pt]{article}
+
+\usepackage[letterpaper,top=0.62in,bottom=0.55in,left=0.78in,right=0.78in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{mathptmx}            % Times-style text font, available in every TeX distribution
+\usepackage{microtype}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage[hidelinks]{hyperref}
+
+\hypersetup{
+  pdftitle={Jiekai He Curriculum Vitae},
+  pdfauthor={Jiekai He},
+  pdfsubject={Academic curriculum vitae in experimental condensed matter physics},
+  pdfkeywords={Physics, Condensed Matter, ARPES, MBE, CV}
+}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+% No hyphenation; let lines stretch a little instead
+\hyphenpenalty=10000
+\exhyphenpenalty=10000
+\emergencystretch=2em
+
+% Section headings: bold uppercase with a rule
+\titleformat{\section}{\normalsize\bfseries}{}{0pt}{\MakeUppercase}[\vspace{1pt}\titlerule]
+\titlespacing*{\section}{0pt}{9pt}{4pt}
+
+\setlist[itemize]{leftmargin=1.1em, itemsep=0pt, topsep=1pt, parsep=0pt, label=\textbullet}
+
+% \entry{Left bold}{Right}  — a line with a right-aligned field
+\newcommand{\entry}[2]{\textbf{#1}\hfill #2\par}
+% \subentry{Left}{Right}
+\newcommand{\subentry}[2]{#1\hfill #2\par}
+
+\begin{document}
+
+{\LARGE\bfseries JIEKAI HE}\par
+\vspace{4pt}
+\href{mailto:jack20070413@mail.ustc.edu.cn}{jack20070413@mail.ustc.edu.cn}\ \ $|$\ \
+\href{https://jackhe496.github.io/}{jackhe496.github.io}\ \ $|$\ \
+\href{https://github.com/JackHe496}{github.com/JackHe496}\ \ $|$\ \ Hefei, China\par
+
+\section{Education}
+\entry{University of Science and Technology of China}{Hefei, China}
+\subentry{B.Sc. in Physics, School of Physical Sciences}{Sep 2025 -- Expected 2029}
+GPA: 4.01/4.3\ \ $|$\ \ Weighted average: 92.43/100\par
+First-year academic rank: 2/199 in the School of Physical Sciences (2025--2026).\par
+Yan Jici Talent Program in Physics, selected through academic screening and interview (2026).\par
+
+\section{Honors and Awards}
+\entry{National Scholarship for Undergraduates, China}{2026}
+
+\section{Research Interests}
+Experimental condensed matter physics; electronic structure of superconducting and topological quantum materials; angle-resolved photoemission spectroscopy (ARPES) and molecular beam epitaxy (MBE).\par
+
+\section{Research Training}
+\entry{Undergraduate Research Training}{Sep 2026 -- Present}
+\textit{ARPES Group of Prof.\ Juan Jiang, USTC}\par
+\begin{itemize}
+  \item Prepare substrates: cutting, annealing, and checking their quality by X-ray diffraction (XRD).
+  \item Grow thin films by MBE through the full workflow under the guidance of senior students; load and transfer samples in ultra-high vacuum.
+  \item Prepare samples for measurement: mounting on holders, wire bonding, and ozone annealing.
+  \item Run XRD measurements on a Rigaku diffractometer for the group; measure transport in a PPMS, including resistance--temperature ($R$--$T$) curves.
+  \item Rewriting the LabVIEW temperature-control program of an MBE chamber in Python with AI coding tools; first version written, debugging before lab use.
+\end{itemize}
+
+\section{Course Project}
+\entry{Spectral-Domain Optical Coherence Tomography}{Fall 2026}
+\textit{Innovative Physics Experiments for Ability Enhancement II, USTC (team of two)}\par
+\begin{itemize}
+  \item Designed the experimental plan; keep the experimental log; process the measured interference spectra.
+  \item Interference spectra recorded; depth reconstruction in progress.
+\end{itemize}
+
+\section{Skills}
+\textbf{Laboratory:} MBE thin-film growth; substrate cutting and annealing; XRD (Rigaku); UHV sample transfer; sample mounting, wire bonding, ozone annealing; PPMS transport measurements ($R$--$T$ curves).\par
+\textbf{Computing:} Python and LaTeX, working with AI coding assistants.\par
+
+\section{Selected Coursework}
+Electrodynamics (100/100); Mathematical Analysis II (97/100); Linear Algebra I (96/100); Thermal Physics (95/100); Electromagnetism (90/100).\par
+Completed Electrodynamics in the first year, one year ahead of the standard curriculum.\par
+In progress (Fall 2026): Advanced Statistical Physics (graduate level), Atomic Physics, Theoretical Mechanics, Optics, Complex Analysis.\par
+
+\section{Languages}
+\subentry{English: IELTS Academic 7.5 overall}{Aug 2025}
+Listening 8.0; Reading 8.0; Writing 6.5; Speaking 6.5.\par
+
+\end{document}

@@ -8,9 +8,10 @@ used only for the light/dark toggle, and every page reads fine without it.
 
 | Path | Purpose |
 | --- | --- |
-| `index.html` | Home: name, bio, contact links, portrait slot, News |
+| `index.html` | Home: name, bio, contact links, portrait slot, Research, Projects, News |
 | `cv/index.html` | HTML version of the CV, mirroring the PDF |
-| `assets/Jiekai_He_CV.pdf` | Downloadable one-page CV |
+| `assets/Jiekai_He_CV.pdf` | Downloadable one-page CV, built from `cv-source/` |
+| `cv-source/Jiekai_He_CV.tex` | LaTeX source of the CV PDF |
 | `assets/site.css` | All styles (colour tokens at the top; dark theme under `html[data-theme="dark"]`) |
 | `assets/site.js` | Light/dark toggle |
 | `assets/fonts/` | Self-hosted WOFF2 subsets: Lora (upright, italic) and LXGW WenKai |
@@ -27,20 +28,27 @@ Edit the HTML directly; the text sits in plain, commented markup.
 - **Bio, contact links**: `index.html`, inside `<section class="intro">`.
 - **News**: add an `<li class="entry">` at the top of the list in `index.html`.
   Keep 3–6 items; drop the oldest when the list grows.
-- **CV**: update `cv/index.html` **and** `assets/Jiekai_He_CV.pdf` together, so the two
-  never disagree. The PDF header (email · city · homepage · GitHub) should stay in the
-  Writer source as well.
+- **Research, Projects**: `index.html`, the sections below the intro. Each item is an
+  `<li class="entry">`: date on the left; title, affiliation and bullets on the right.
+  Add a nav link only if a list grows long enough to deserve its own page.
+- **CV**: edit `cv/index.html` **and** `cv-source/Jiekai_He_CV.tex` together, so the page
+  and the PDF never disagree. Rebuild the PDF and copy it into place:
+
+  ```sh
+  cd cv-source
+  pdflatex Jiekai_He_CV.tex
+  cp Jiekai_He_CV.pdf ../assets/Jiekai_He_CV.pdf
+  ```
+
+  The CV must stay on one page; check the PDF after each change.
 - **Portrait**: put a 4:5 photo (about 480×600, WebP or JPEG) at `assets/portrait.webp`,
   then follow the comment above `<figure class="portrait">` in `index.html` — replace the
   placeholder `<div>` with the `<img>` line given there.
-- **Projects** (when there is a first real item): add a `<section class="section">` to
-  `index.html` below News, reusing the `entries` list markup — date on the left, title,
-  one-line summary and links (report PDF, code) on the right. Add a nav link only if the
-  list grows long enough to deserve its own page.
 
 ### Things to update once a year
 
 - "second-year" in the bio (`index.html`) every September.
+- "In progress" courses on the CV each semester, once grades are out.
 - `© 2026` in the footer of `index.html`, `cv/index.html`, `404.html`.
 - `<lastmod>` dates in `sitemap.xml` when pages change substantially.
 
