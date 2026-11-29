@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>CV · Jiekai He</title>
-  <meta name="description" content="Curriculum vitae of Jiekai He (何杰凯), physics undergraduate at the University of Science and Technology of China (USTC): education, honors, research training in an MBE and ARPES group, course project, skills, coursework, and languages.">
+  <meta name="description" content="Curriculum vitae of Jiekai He (何杰凯), physics undergraduate at the University of Science and Technology of China (USTC): education, honors, research in an MBE and ARPES group and on Bayesian experimental design for ARPES, course project, skills, coursework, and languages.">
   <link rel="canonical" href="https://jackhe496.github.io/cv/">
   <meta name="theme-color" content="#f9f3e7">
   <script>(function(){var r=document.documentElement,t;try{t=localStorage.getItem('jiekai-theme')}catch(e){}if(t!=='dark'&&t!=='light'){t=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}r.dataset.theme=t;r.classList.add('js');var m=document.querySelector('meta[name="theme-color"]');if(m&&t==='dark')m.content='#262624'})()</script>
@@ -77,12 +77,25 @@
 
     <section class="section" aria-labelledby="interests">
       <h2 id="interests">Research Interests</h2>
-      <p>Experimental condensed matter physics; electronic structure of superconducting and topological quantum materials; angle-resolved photoemission spectroscopy (ARPES) and molecular beam epitaxy (MBE).</p>
+      <p>Experimental condensed matter physics; electronic structure of superconducting and topological quantum materials; angle-resolved photoemission spectroscopy (ARPES), molecular beam epitaxy (MBE), and Bayesian experimental design.</p>
     </section>
 
     <section class="section" aria-labelledby="research">
-      <h2 id="research">Research Training</h2>
+      <h2 id="research">Research Experience</h2>
       <ul class="entries">
+        <li class="entry">
+          <span class="date">Oct 2026 – Present</span>
+          <div>
+            <h3>Bayesian Experimental Design for ARPES under Matrix-Element Misspecification</h3>
+            <p class="where">Group of <a href="https://yuanhangzhang98.github.io/">Prof. Yuanhang Zhang</a>, School of Artificial Intelligence and Data Science, USTC</p>
+            <ul>
+              <li>Built a synthetic ARPES pipeline in which the ground truth uses <i>k</i>-dependent photoemission matrix elements (precomputed with chinook) and inference uses a simplified constant-weight model, isolating how model misspecification biases band-parameter inference.</li>
+              <li>Showed that constant orbital weights make posterior intervals miscalibrated, and compared physics-based fixes with generic robust experimental-design baselines under uniform, expected-information-gain-optimal and space-filling designs on ~500 paired ground truths (McNemar and paired Wilcoxon tests).</li>
+              <li>Found that a profile-likelihood interval restores near-nominal coverage (87–91%) for the best physics-based fix, and identified when adaptive designs hurt calibration.</li>
+              <li>Manuscript in preparation (first author).</li>
+            </ul>
+          </div>
+        </li>
         <li class="entry">
           <span class="date">Sep 2026 – Present</span>
           <div>
@@ -109,8 +122,7 @@
             <h3>Spectral-Domain Optical Coherence Tomography</h3>
             <p class="where">Innovative Physics Experiments for Ability Enhancement II, USTC · team of two</p>
             <ul>
-              <li>Designed the experimental plan; keep the experimental log; process the measured interference spectra.</li>
-              <li>Interference spectra recorded; depth reconstruction in progress.</li>
+              <li>Designed the experimental plan, keep the lab log, and process the interference spectra; depth reconstruction in progress.</li>
             </ul>
           </div>
         </li>
@@ -123,6 +135,10 @@
         <li class="entry">
           <span class="date">Laboratory</span>
           <p>MBE thin-film growth; substrate cutting and annealing; XRD (Rigaku); UHV sample transfer; sample mounting, wire bonding, ozone annealing; PPMS transport measurements (R–T curves).</p>
+        </li>
+        <li class="entry">
+          <span class="date">Methods</span>
+          <p>Bayesian inference (grid and Laplace posteriors); Bayesian experimental design; ARPES and tight-binding simulation (chinook).</p>
         </li>
         <li class="entry">
           <span class="date">Computing</span>

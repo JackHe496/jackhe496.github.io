@@ -5,7 +5,7 @@
 
 \documentclass[11pt]{article}
 
-\usepackage[letterpaper,top=0.62in,bottom=0.55in,left=0.78in,right=0.78in]{geometry}
+\usepackage[letterpaper,top=0.5in,bottom=0.45in,left=0.7in,right=0.7in]{geometry}
 \usepackage[T1]{fontenc}
 \usepackage{mathptmx}            % Times-style text font, available in every TeX distribution
 \usepackage{microtype}
@@ -31,7 +31,7 @@
 
 % Section headings: bold uppercase with a rule
 \titleformat{\section}{\normalsize\bfseries}{}{0pt}{\MakeUppercase}[\vspace{1pt}\titlerule]
-\titlespacing*{\section}{0pt}{9pt}{4pt}
+\titlespacing*{\section}{0pt}{6pt}{3pt}
 
 \setlist[itemize]{leftmargin=1.1em, itemsep=0pt, topsep=1pt, parsep=0pt, label=\textbullet}
 
@@ -41,6 +41,7 @@
 \newcommand{\subentry}[2]{#1\hfill #2\par}
 
 \begin{document}
+\fontsize{10.5pt}{12.6pt}\selectfont   % 10.5 pt body keeps the CV on one page
 
 {\LARGE\bfseries JIEKAI HE}\par
 \vspace{4pt}
@@ -51,24 +52,32 @@
 \section{Education}
 \entry{University of Science and Technology of China}{Hefei, China}
 \subentry{B.Sc. in Physics, School of Physical Sciences}{Sep 2025 -- Expected 2029}
-GPA: 4.01/4.3\ \ $|$\ \ Weighted average: 92.43/100\par
-First-year academic rank: 2/199 in the School of Physical Sciences (2025--2026).\par
+GPA: 4.01/4.3\ \ $|$\ \ Weighted average: 92.43/100\ \ $|$\ \ First-year rank: 2/199 in the School of Physical Sciences (2025--2026)\par
 Yan Jici Talent Program in Physics, selected through academic screening and interview (2026).\par
 
 \section{Honors and Awards}
 \entry{National Scholarship for Undergraduates, China}{2026}
 
 \section{Research Interests}
-Experimental condensed matter physics; electronic structure of superconducting and topological quantum materials; angle-resolved photoemission spectroscopy (ARPES) and molecular beam epitaxy (MBE).\par
+Experimental condensed matter physics; electronic structure of superconducting and topological quantum materials; ARPES, molecular beam epitaxy (MBE), and Bayesian experimental design.\par
 
-\section{Research Training}
+\section{Research Experience}
+\entry{Bayesian Experimental Design for ARPES under Matrix-Element Misspecification}{Oct 2026 -- Present}
+\textit{Group of Prof.\ Yuanhang Zhang, School of Artificial Intelligence and Data Science, USTC}\par
+\begin{itemize}
+  \item Built a synthetic ARPES pipeline whose ground truth uses $k$-dependent photoemission matrix elements (precomputed with chinook) while inference uses a constant-weight model, isolating how model misspecification biases band-parameter inference.
+  \item Showed that constant orbital weights make posterior intervals miscalibrated, and compared physics-based fixes with generic robust experimental-design baselines under uniform, expected-information-gain-optimal and space-filling designs on $\sim$500 paired ground truths (McNemar and paired Wilcoxon tests).
+  \item Found that a profile-likelihood interval restores near-nominal coverage (87--91\%) for the best physics-based fix, and identified when adaptive designs hurt calibration.
+  \item Manuscript in preparation (first author).
+\end{itemize}
+\vspace{2pt}
 \entry{Undergraduate Research Training}{Sep 2026 -- Present}
 \textit{ARPES Group of Prof.\ Juan Jiang, USTC}\par
 \begin{itemize}
   \item Prepare substrates: cutting, annealing, and checking their quality by X-ray diffraction (XRD).
-  \item Grow thin films by MBE through the full workflow under the guidance of senior students; load and transfer samples in ultra-high vacuum.
+  \item Grow thin films by MBE through the full workflow, guided by senior students; load and transfer samples in UHV.
   \item Prepare samples for measurement: mounting on holders, wire bonding, and ozone annealing.
-  \item Run XRD measurements on a Rigaku diffractometer for the group; measure transport in a PPMS, including resistance--temperature ($R$--$T$) curves.
+  \item Run XRD on a Rigaku diffractometer for the group; measure transport in a PPMS, including $R$--$T$ curves.
   \item Rewriting the LabVIEW temperature-control program of an MBE chamber in Python with AI coding tools; first version written, debugging before lab use.
 \end{itemize}
 
@@ -76,21 +85,19 @@ Experimental condensed matter physics; electronic structure of superconducting a
 \entry{Spectral-Domain Optical Coherence Tomography}{Fall 2026}
 \textit{Innovative Physics Experiments for Ability Enhancement II, USTC (team of two)}\par
 \begin{itemize}
-  \item Designed the experimental plan; keep the experimental log; process the measured interference spectra.
-  \item Interference spectra recorded; depth reconstruction in progress.
+  \item Designed the experimental plan, keep the lab log, and process the interference spectra; depth reconstruction in progress.
 \end{itemize}
 
 \section{Skills}
 \textbf{Laboratory:} MBE thin-film growth; substrate cutting and annealing; XRD (Rigaku); UHV sample transfer; sample mounting, wire bonding, ozone annealing; PPMS transport measurements ($R$--$T$ curves).\par
+\textbf{Methods:} Bayesian inference (grid and Laplace posteriors); Bayesian experimental design; ARPES and tight-binding simulation (chinook).\par
 \textbf{Computing:} Python and LaTeX, working with AI coding assistants.\par
 
 \section{Selected Coursework}
-Electrodynamics (100/100); Mathematical Analysis II (97/100); Linear Algebra I (96/100); Thermal Physics (95/100); Electromagnetism (90/100).\par
-Completed Electrodynamics in the first year, one year ahead of the standard curriculum.\par
+Electrodynamics (100/100, taken in the first year, one year ahead of the standard curriculum); Mathematical Analysis II (97/100); Linear Algebra I (96/100); Thermal Physics (95/100); Electromagnetism (90/100).\par
 In progress (Fall 2026): Advanced Statistical Physics (graduate level), Atomic Physics, Theoretical Mechanics, Optics, Complex Analysis.\par
 
 \section{Languages}
-\subentry{English: IELTS Academic 7.5 overall}{Aug 2025}
-Listening 8.0; Reading 8.0; Writing 6.5; Speaking 6.5.\par
+\subentry{English: IELTS Academic 7.5 overall (Listening 8.0, Reading 8.0, Writing 6.5, Speaking 6.5)}{Aug 2025}
 
 \end{document}

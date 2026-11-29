@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Jiekai He</title>
-  <meta name="description" content="Jiekai He (何杰凯), physics undergraduate at the University of Science and Technology of China (USTC), training in Prof. Juan Jiang’s MBE and ARPES group on quantum materials.">
+  <meta name="description" content="Jiekai He (何杰凯), physics undergraduate at the University of Science and Technology of China (USTC), training in Prof. Juan Jiang’s MBE and ARPES group and working on Bayesian experimental design for ARPES.">
   <link rel="canonical" href="https://jackhe496.github.io/">
   <meta name="theme-color" content="#f9f3e7">
   <script>(function(){var r=document.documentElement,t;try{t=localStorage.getItem('jiekai-theme')}catch(e){}if(t!=='dark'&&t!=='light'){t=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}r.dataset.theme=t;r.classList.add('js');var m=document.querySelector('meta[name="theme-color"]');if(m&&t==='dark')m.content='#262624'})()</script>
@@ -41,7 +41,7 @@
       "name": "University of Science and Technology of China",
       "url": "https://www.ustc.edu.cn/"
     },
-    "knowsAbout": ["Experimental condensed matter physics", "Quantum materials", "Angle-resolved photoemission spectroscopy", "Molecular beam epitaxy", "Semiconductor materials and devices"],
+    "knowsAbout": ["Experimental condensed matter physics", "Quantum materials", "Angle-resolved photoemission spectroscopy", "Molecular beam epitaxy", "Bayesian experimental design", "Semiconductor materials and devices"],
     "sameAs": ["https://github.com/JackHe496"]
   }
   </script>
@@ -67,8 +67,8 @@
         <p class="subtitle">Physics undergraduate · USTC</p>
 
         <div class="bio">
-          <p>I am a second-year undergraduate in the Yan Jici Talent Program in Physics at the University of Science and Technology of China (USTC). Since September 2026, I have been training in Prof. Juan Jiang’s group, which grows low-dimensional quantum materials by molecular beam epitaxy (MBE) and studies their electronic structure with angle-resolved photoemission spectroscopy (ARPES). I take part in substrate preparation, MBE thin-film growth, sample preparation, and X-ray diffraction and transport measurements while learning ARPES.</p>
-          <p>I am interested in experimental condensed matter physics, especially the electronic structure of superconducting and topological quantum materials, as well as semiconductor materials and devices.</p>
+          <p>I am a second-year undergraduate in the Yan Jici Talent Program in Physics at the University of Science and Technology of China (USTC). Since September 2026, I have been training in Prof. Juan Jiang’s group, which grows low-dimensional quantum materials by molecular beam epitaxy (MBE) and studies their electronic structure with angle-resolved photoemission spectroscopy (ARPES). There I take part in substrate preparation, MBE thin-film growth, sample preparation, and X-ray diffraction and transport measurements. With Prof. Yuanhang Zhang, I study how Bayesian experimental design for ARPES behaves when the photoemission model is wrong.</p>
+          <p>I am interested in experimental condensed matter physics, especially the electronic structure of superconducting and topological quantum materials, and in statistical methods for designing and analysing ARPES experiments. I am also interested in semiconductor materials and devices.</p>
         </div>
 
         <ul class="contact">
@@ -88,6 +88,19 @@
     <section class="section" aria-labelledby="research-title">
       <h2 id="research-title">Research</h2>
       <ul class="entries">
+        <li class="entry">
+          <span class="date">Oct 2026 – present</span>
+          <div>
+            <h3>Bayesian Experimental Design for ARPES under Matrix-Element Misspecification</h3>
+            <p class="where">Group of <a href="https://yuanhangzhang98.github.io/">Prof. Yuanhang Zhang</a>, School of Artificial Intelligence and Data Science, USTC</p>
+            <ul>
+              <li>Built a synthetic ARPES pipeline in which the ground truth uses <i>k</i>-dependent photoemission matrix elements (precomputed with chinook) and inference uses a simplified constant-weight model, isolating how model misspecification biases band-parameter inference.</li>
+              <li>Showed that constant orbital weights make posterior intervals miscalibrated, and compared physics-based fixes with generic robust experimental-design baselines under uniform, expected-information-gain-optimal and space-filling designs on ~500 paired ground truths (McNemar and paired Wilcoxon tests).</li>
+              <li>Found that a profile-likelihood interval restores near-nominal coverage (87–91%) for the best physics-based fix, and identified when adaptive designs hurt calibration.</li>
+              <li>Manuscript in preparation (first author).</li>
+            </ul>
+          </div>
+        </li>
         <li class="entry">
           <span class="date">Sep 2026 – present</span>
           <div>
@@ -122,6 +135,10 @@
     <section class="section" aria-labelledby="news-title">
       <h2 id="news-title">News</h2>
       <ul class="entries">
+        <li class="entry">
+          <time class="date" datetime="2026-10">Oct 2026</time>
+          <p>Started a research project on Bayesian experimental design for ARPES with Prof. Yuanhang Zhang.</p>
+        </li>
         <li class="entry">
           <time class="date" datetime="2026-09">Sep 2026</time>
           <p>Began undergraduate research training in Prof. Juan Jiang’s ARPES group at USTC.</p>
