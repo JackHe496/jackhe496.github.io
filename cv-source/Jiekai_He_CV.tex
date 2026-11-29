@@ -67,7 +67,7 @@ Experimental condensed matter physics; electronic structure of superconducting a
 \begin{itemize}
   \item Built a synthetic ARPES pipeline whose ground truth uses $k$-dependent photoemission matrix elements (precomputed with chinook) while inference uses a constant-weight model, isolating how model misspecification biases band-parameter inference.
   \item Showed that constant orbital weights make posterior intervals miscalibrated, and compared physics-based fixes with generic robust experimental-design baselines under uniform, expected-information-gain-optimal and space-filling designs on $\sim$500 paired ground truths (McNemar and paired Wilcoxon tests).
-  \item Found that a profile-likelihood interval restores near-nominal coverage (87--91\%) for the best physics-based fix, and identified when adaptive designs hurt calibration.
+  \item Found that combining the best physics-based fix with a profile-likelihood interval largely restores calibration, and identified when adaptive designs hurt calibration.
   \item Manuscript in preparation (first author).
 \end{itemize}
 \vspace{2pt}
